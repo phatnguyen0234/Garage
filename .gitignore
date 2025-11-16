@@ -1,0 +1,10 @@
+target/
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+*.class
+*.log
+.DS_Store
+
